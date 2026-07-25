@@ -1,0 +1,6 @@
+{
+  "name": "Coffee Shack Stirchley",
+  "description": "Family run coffee and gift shop in Stirchley, Birmingham.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
